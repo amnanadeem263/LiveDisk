@@ -1,0 +1,8 @@
+engine/livedisk
+engine/test_runner
+engine/reports/
+backend/history.db
+__pycache__/
+node_modules/
+frontend/dist/
+.env
